@@ -5,6 +5,9 @@ import LoginScreen from "../screens/LoginScreen";
 import RegisterScreen from "../screens/RegisterScreen";
 import HomeScreen from "../screens/HomeScreen";
 import ProfileScreen from "../screens/ProfileScreen";
+import AdviceScreen from "../screens/AdviceScreen";
+import ImageScreen from "../screens/ImageScreen";
+
 
 export type RootStackParamList = {
   Splash: undefined;
@@ -12,6 +15,9 @@ export type RootStackParamList = {
   Register: undefined;
   Home: undefined;
   Profile: undefined;
+  Advice: undefined;
+  Image: undefined;
+  
 };
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
@@ -61,6 +67,9 @@ export default function RootStack() {
       component={ProfileScreen}
       options={{ title: "Profile" }}
     />
+    <Stack.Screen name="Advice" component={AdviceScreen} />
+<Stack.Screen name="Image" component={ImageScreen} />
+
   </Stack.Navigator>
 );
 
